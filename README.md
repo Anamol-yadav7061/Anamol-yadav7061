@@ -3,7 +3,7 @@
 
 <!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
 <div align="center">
-  <a href="https://anamol-yadav7061.github.io/my-own-web/">
+  <a href="https://anamol-yadav7061.github.io/-.com/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=7DD3FC&center=true&vCenter=true&width=800&height=50&lines=Hi+%F0%9F%91%8B+I'm+Anamol+Kumar+Yadav;I+build+websites+%26+mobile+apps+%F0%9F%92%BB;I+hunt+bugs+%26+secure+the+web+%F0%9F%90%9E;Ethical+Hacker+%7C+Security+Researcher+%F0%9F%9B%A1%EF%B8%8F;I+work+with+30%2B+languages+%26+frameworks+%E2%9A%A1;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing animation" />
   </a>
 </div>
@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/%F0%9F%8C%90_Visit_My_Website-7DD3FC?style=for-the-badge&logoColor=black)](https://anamol-yadav7061.github.io/my-own-web/)
+[![Website](https://img.shields.io/badge/%F0%9F%8C%90_Visit_My_Website-7DD3FC?style=for-the-badge&logoColor=black)](https://anamol-yadav7061.github.io/-.com/)
 ![Profile Views](https://komarev.com/ghpvc/?username=Anamol-yadav7061&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/Anamol-yadav7061?style=for-the-badge&logo=github&color=8957e5)
 ![Stars](https://img.shields.io/github/stars/Anamol-yadav7061?style=for-the-badge&logo=github&color=e3b341)
@@ -51,13 +51,13 @@
 
 <div align="center">
 
-<a href="https://anamol-yadav7061.github.io/my-own-web/">
+<a href="https://anamol-yadav7061.github.io/-.com/">
   <img width="75%" src="https://api.microlink.io/?url=https%3A%2F%2Fanamol-yadav7061.github.io%2Fmy-own-web%2F&screenshot=true&meta=false&embed=screenshot.url" alt="My Website Preview" />
 </a>
 
 <br/><br/>
 
-<a href="https://anamol-yadav7061.github.io/my-own-web/">
+<a href="https://anamol-yadav7061.github.io/-.com/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%91%89+Click+here+to+visit+my+website;anamol-yadav7061.github.io%2Fmy-own-web" alt="Website link" />
 </a>
 
@@ -204,7 +204,7 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnamolkumarXA)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/anamol_706153)
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/Devloper7061)
-[![Website](https://img.shields.io/badge/Website-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=black)](https://anamol-yadav7061.github.io/my-own-web/)
+[![Website](https://img.shields.io/badge/Website-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=black)](https://anamol-yadav7061.github.io/-.com/)
 
 </div>
 
