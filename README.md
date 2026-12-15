@@ -1,242 +1,389 @@
-<!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Anamol%20Kumar%20Yadav&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Bug%20Bounty%20Hunter%20%E2%80%A2%20Ethical%20Hacker&descSize=19&descAlignY=60" alt="Anamol Kumar Yadav" />
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--          ANAMOL • CYBER DEVELOPER • ULTRA ANIMATED EDITION         -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&text=ANAMOL%20KUMAR%20YADAV&fontSize=58&color=0:000000,30:020617,60:0a1628,100:00111a&fontColor=00F5FF&stroke=00F5FF&strokeWidth=2&desc=%E2%9A%A1%20FULL-STACK%20DEVELOPER%20%E2%80%A2%20ETHICAL%20HACKER%20%E2%80%A2%20BUG%20BOUNTY%20HUNTER%20%E2%9A%A1&descSize=18&descAlignY=72&animation=twinkling" alt="Anamol Kumar Yadav header" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2200&pause=700&color=00F5FF&center=true&vCenter=true&repeat=true&width=980&height=70&lines=%3E_+INITIALIZING+CYBER+PROFILE...;%3E_+ACCESS+GRANTED+%E2%9C%85+WELCOME+TO+MY+DOMAIN;%3E_+FULL-STACK+DEVELOPER+%7C+BUILDING+THE+FUTURE;%3E_+ETHICAL+HACKER+%7C+BREAKING+TO+SECURE;%3E_+BUG+BOUNTY+HUNTER+%7C+HUNTING+ZERO+DAYS;%3E_+WEB+%2B+API+SECURITY+%7C+PENETRATION+TESTING;%3E_+CODE.+SECURE.+REPEAT.+%F0%9F%94%A5" alt="Typing SVG" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
+</div>
+
+<div align="center">
+
   <a href="https://anamol-yadav7061.github.io/-.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=7DD3FC&center=true&vCenter=true&width=800&height=50&lines=Hi+%F0%9F%91%8B+I'm+Anamol+Kumar+Yadav;I+build+websites+%26+mobile+apps+%F0%9F%92%BB;I+hunt+bugs+%26+secure+the+web+%F0%9F%90%9E;Ethical+Hacker+%7C+Security+Researcher+%F0%9F%9B%A1%EF%B8%8F;I+work+with+30%2B+languages+%26+frameworks+%E2%9A%A1;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing animation" />
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_WEBSITE-LIVE_NOW-00F5FF?style=for-the-badge&labelColor=020617" alt="Website" />
+  </a>
+  <a href="mailto:anamolsir7061@gmail.com">
+    <img src="https://img.shields.io/badge/%F0%9F%93%A7_EMAIL-CONTACT_ME-FF2D55?style=for-the-badge&labelColor=020617" alt="Email" />
+  </a>
+  <a href="https://t.me/AnamolKumarsir">
+    <img src="https://img.shields.io/badge/%F0%9F%92%AC_TELEGRAM-LET'S_CHAT-26A5E4?style=for-the-badge&labelColor=020617" alt="Telegram" />
+  </a>
+  <a href="https://buymeacoffee.com/anamolsir7061">
+    <img src="https://img.shields.io/badge/%E2%98%95_COFFEE-SUPPORT-FFDD00?style=for-the-badge&labelColor=020617&logoColor=000" alt="Buy me a coffee" />
+  </a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Anamol-yadav7061&label=%F0%9F%91%81%EF%B8%8F%20PROFILE%20VIEWS&color=00f5ff&style=for-the-badge&labelColor=020617" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Anamol-yadav7061?label=%F0%9F%91%A5%20FOLLOWERS&style=for-the-badge&color=8B5CF6&labelColor=020617&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Anamol-yadav7061?label=%E2%AD%90%20STARS&style=for-the-badge&color=F59E0B&labelColor=020617&logo=github" alt="Stars" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%A5_STATUS-ONLINE-00FF88?style=for-the-badge&labelColor=020617" alt="Status" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="animated line" />
+</div>
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32"> `SYSTEM://ABOUT_ME` <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32">
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280" alt="coding gif" />
+</div>
+
+```js
+┌──(anamol㉿cyber-terminal)-[~]
+└─$ ./whoami --verbose
+
+╔══════════════════════════════════════════════════════════════╗
+║  👤  USER        : Anamol Kumar Yadav                        ║
+║  💻  ROLE        : Full-Stack Developer                     ║
+║  🛡️  SPECIALTY   : Web & Mobile Development                 ║
+║  ⚔️  SECONDARY   : Ethical Hacking & Bug Bounty             ║
+║  🎯  FOCUS       : Security • Performance • Clean UI/UX     ║
+║  🧠  MINDSET     : Learn → Build → Break → Secure → Repeat  ║
+║  📡  STATUS      : [ ONLINE ]  Learning | Building | Hunting║
+╚══════════════════════════════════════════════════════════════╝
+
+>_ "Build before break — and secure what gets built."
+```
+
+<div align="center">
+
+| ⚡ | WHAT I DO | 🔥 |
+|:---:|:---|:---:|
+| 🔭 | Building modern **web & mobile applications** that actually solve problems | 🚀 |
+| 🛡️ | Hunting vulnerabilities & practicing **responsible disclosure** | 🎯 |
+| 🌱 | Leveling up in **penetration testing, API security & web exploitation** | 🧠 |
+| 🤝 | Open to collabs on **development & ethical security projects** | 💥 |
+| 🏆 | Mission: **create useful products and make the web safer** | 🌍 |
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
+</div>
+
+## 🎭 `IDENTITY://MULTI_CLASS_CHARACTER`
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="120" alt="dev gif"/><br/>
+      <b>⚡ FULL-STACK DEVELOPER</b><br/><br/>
+      <sub>🏗️ Scalable Applications</sub><br/>
+      <sub>🎨 Modern Web Experiences</sub><br/>
+      <sub>📱 Mobile-Ready Interfaces</sub><br/>
+      <sub>⚙️ Clean & Performant Code</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="120" alt="security gif"/><br/>
+      <b>🛡️ BUG BOUNTY HUNTER</b><br/><br/>
+      <sub>🔍 Vulnerability Research</sub><br/>
+      <sub>📢 Responsible Disclosure</sub><br/>
+      <sub>🎯 Real-World Targets</sub><br/>
+      <sub>💰 Hunting Critical Bugs</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="120" alt="hacker gif"/><br/>
+      <b>🕶️ ETHICAL HACKER</b><br/><br/>
+      <sub>🔐 Security Testing</sub><br/>
+      <sub>🌐 API & Web Security</sub><br/>
+      <sub>⚖️ Legal & Ethical Work</sub><br/>
+      <sub>🧪 Pentest & Recon</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="animated line" />
+</div>
+
+## 🌐 `LIVE_ACCESS://MY_WEBSITE`
+
+<div align="center">
+
+  <a href="https://anamol-yadav7061.github.io/-.com/">
+    <img width="85%" src="https://api.microlink.io/?url=https%3A%2F%2Fanamol-yadav7061.github.io%2F-.com%2F&screenshot=true&meta=false&embed=screenshot.url" alt="Website live preview" />
+  </a>
+
+  <br/><br/>
+
+  <a href="https://anamol-yadav7061.github.io/-.com/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_ENTER_MY_WEBSITE-CLICK_HERE-00F5FF?style=for-the-badge&labelColor=020617" alt="Enter website" />
+  </a>
+
+  <br/>
+
+  <sub>⚡ Portfolio live hai — ek click mein dekh lo! ⚡</sub>
+
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
+</div>
+
+## ⚔️ `TECH_ARSENAL://WEAPONS_LOADED`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100" alt="code gif" />
+</div>
+
+<div align="center">
+
+### 🧠 Languages & Markup
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,c,cpp,bash,ruby,swift,r&perline=13&theme=dark" alt="Languages" />
+
+### 🎨 Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,svelte,astro,bootstrap,tailwind,nodejs,express,fastapi,django,flask&perline=12&theme=dark" alt="Frameworks" />
+
+### ☁️ Databases, Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,aws,gcp,vercel,docker,git,github,nginx&perline=12&theme=dark" alt="Infra" />
+
+### 🛡️ Security & Developer Tools
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,vscode,postman,figma,githubactions&perline=10&theme=dark" alt="Tools" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="animated line" />
+</div>
+
+## 🎯 `MISSION_DIRECTIVES://ACTIVE`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="480" alt="mission gif" />
+</div>
+
+```yaml
+# ═══════════════════════════════════════════════
+#  ANAMOL.exe — MISSION CONFIG
+# ═══════════════════════════════════════════════
+
+mission:
+  codename: "BUILD_AND_SECURE"
+  status: "ACTIVE 🟢"
+
+objectives:
+  - "🚀 Develop: scalable, fast & accessible products"
+  - "🛡️ Secure: applications through ethical testing"
+  - "🧠 Learn: continuously and share knowledge"
+  - "🤝 Collaborate: with developers & security researchers"
+  - "⚖️ Operate: with integrity, privacy & responsibility"
+
+principles:
+  - "❌ Never test without permission"
+  - "📢 Report vulnerabilities responsibly"
+  - "🔨 Build before break — and secure what gets built"
+
+current_grind:
+  - "🔥 Full-Stack Projects"
+  - "🔍 Bug Bounty Hunting"
+  - "🧪 Web & API Penetration Testing"
+  - "📚 Leveling up every single day"
+```
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
+</div>
+
+## 📊 `GITHUB_TELEMETRY://LIVE_STATS`
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Anamol-yadav7061&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=FFFFFF&ring_color=8B5CF6&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anamol-yadav7061&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF&langs_count=8" height="180" alt="Top languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=Anamol-yadav7061&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F5FF&ring=00F5FF&fire=FF6B6B&currStreakLabel=00F5FF&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anamol-yadav7061&bg_color=0D1117&color=00F5FF&line=8B5CF6&point=FF6B6B&area=true&area_color=00F5FF&hide_border=true&custom_title=ANAMOL%27S%20CONTRIBUTION%20GRAPH%20%F0%9F%94%A5" alt="Contribution graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Anamol-yadav7061&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=7" alt="GitHub trophies" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anamol-yadav7061&theme=tokyonight" width="95%" alt="Profile details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anamol-yadav7061&theme=tokyonight" height="180" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Anamol-yadav7061&theme=tokyonight" height="180" alt="Most commit language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Anamol-yadav7061&theme=tokyonight&utcOffset=5.5" height="180" alt="Productive time" />
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="animated line" />
+</div>
+
+## 🐍 `CONTRIBUTION_SNAKE://EATING_MY_COMMITS`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anamol-yadav7061/Anamol-yadav7061/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anamol-yadav7061/Anamol-yadav7061/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Anamol-yadav7061/Anamol-yadav7061/output/github-snake-dark.svg" width="95%" />
+  </picture>
+
+  <br/>
+  <sub>⚙️ Snake ko active karne ke liye apne profile repo me GitHub Action setup karna hoga (snake.yml).</sub>
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
+</div>
+
+## 📡 `ESTABLISH_CONNECTION://CONNECT_WITH_ME`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="100" alt="connect gif" />
+  <br/><br/>
+
+  <a href="https://t.me/AnamolKumarsir">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://www.instagram.com/anamol_7061">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://youtube.com/@anamolkumar-e1k">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://x.com/AnamolkumarXA">
+    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://discord.gg/anamol_706153">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://reddit.com/user/Devloper7061">
+    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
+  </a>
+  <a href="mailto:anamolsir7061@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/%F0%9F%93%A7_anamolsir7061%40gmail.com-D14836?style=for-the-badge&labelColor=020617" alt="email badge" />
+
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
+</div>
+
+## 💬 `RANDOM_DEV_QUOTE://WISDOM`
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Random dev quote" />
+</div>
+
+<br/>
+
+## 😂 `MEME_ZONE://DEBUG_MOOD`
+
+<div align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder&qColor=%2300F5FF&aColor=%23FFFFFF&bgColor=%230D1117" alt="Random dev joke" />
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="animated line" />
+</div>
+
+## ☕ `SUPPORT://FUEL_THE_GRIND`
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="100" alt="coffee" />
+
+  <h3>⚡ Like my work? Fuel me with a coffee! ⚡</h3>
+  <p>Agar mera kaam pasand aaye, ek coffee se support kar do — terminal chalta rahega 😄</p>
+
+  <a href="https://buymeacoffee.com/anamolsir7061">
+    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000" alt="Buy Me A Coffee" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-
-[![Website](https://img.shields.io/badge/%F0%9F%8C%90_Visit_My_Website-7DD3FC?style=for-the-badge&logoColor=black)](https://anamol-yadav7061.github.io/-.com/)
-![Profile Views](https://komarev.com/ghpvc/?username=Anamol-yadav7061&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Anamol-yadav7061?style=for-the-badge&logo=github&color=8957e5)
-![Stars](https://img.shields.io/github/stars/Anamol-yadav7061?style=for-the-badge&logo=github&color=e3b341)
-
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="animated line" />
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## 💫 About Me
-
-<img align="right" width="320" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=1200&color=A78BFA&width=320&height=90&lines=%3E+build()+%F0%9F%9B%A0%EF%B8%8F;%3E+test()+%F0%9F%A7%AA;%3E+secure()+%F0%9F%94%90;%3E+repeat()+%F0%9F%94%81" alt="code loop" />
-
-- 🔭 Currently working on **web & mobile apps**, plus **bug bounty hunting** and security research on real-world websites
-- 🌱 Learning **ethical hacking, web application security, penetration testing** and **full-stack development**
-- 👯 Looking to collaborate on **web development, app development, bug bounty** and **ethical hacking** projects
-- 🤝 Looking for help with **advanced web exploitation, API security testing** and **scaling my apps and websites**
-- 💬 Ask me about **web development, app development, bug bounty, ethical hacking** and **account & password security**
-- ⚡ **Fun fact:** I'm **Anamol Kumar Yadav**, a hacker and developer both. I build websites and apps by day, and I break them (legally) to find bugs and make them safer.
-
-<br/>
-
-### 🛠️ What I Do
-
 <div align="center">
-
-| 👨‍💻 Developer | 🐞 Bug Bounty Hunter | 🛡️ Ethical Hacker |
-|:---:|:---:|:---:|
-| Built many websites and apps | Reports vulnerabilities responsibly | Active in security research |
-| Web • Mobile • Full-Stack | Real-world websites | Web exploitation • API security |
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## 🌐 My Website
-
-<div align="center">
-
-<a href="https://anamol-yadav7061.github.io/-.com/">
-  <img width="75%" src="https://api.microlink.io/?url=https%3A%2F%2Fanamol-yadav7061.github.io%2Fmy-own-web%2F&screenshot=true&meta=false&embed=screenshot.url" alt="My Website Preview" />
-</a>
-
-<br/><br/>
-
-<a href="https://anamol-yadav7061.github.io/-.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%91%89+Click+here+to+visit+my+website;anamol-yadav7061.github.io%2Fmy-own-web" alt="Website link" />
-</a>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## 💻 Tech Stack
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&height=35&lines=Languages%2C+frameworks%2C+cloud%2C+databases+and+more...;A+wide+toolbox+I+use+to+build+and+secure+things+%F0%9F%A7%B0" alt="stack intro" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,cpp,bash,ruby,swift,scala,r,julia&perline=14" alt="languages" />
-
-</div>
-
-### 🧑‍💻 Programming Languages
-
-<div align="center">
-
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) ![Octave](https://img.shields.io/badge/OCTAVE-darkblue?style=for-the-badge&logo=octave&logoColor=fcd683) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white)
-
-</div>
-
-### 🎨 Frameworks, Libraries & Frontend
-
-<div align="center">
-
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Gutenberg](https://img.shields.io/badge/gutenberg-%23077CB2.svg?style=for-the-badge&logo=gutenberg&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-
-</div>
-
-### ⚙️ Backend, Runtimes & Mobile
-
-<div align="center">
-
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Deno JS](https://img.shields.io/badge/deno%20js-000000?style=for-the-badge&logo=deno&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white) ![Xamarin](https://img.shields.io/badge/Xamarin-3199DC?style=for-the-badge&logo=xamarin&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![RayLib](https://img.shields.io/badge/RAYLIB-FFFFFF?style=for-the-badge&logo=raylib&logoColor=black) ![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white) ![Mosquitto](https://img.shields.io/badge/mosquitto-%233C5280.svg?style=for-the-badge&logo=eclipsemosquitto&logoColor=white)
-
-</div>
-
-### 🗄️ Databases & Big Data
-
-<div align="center">
-
-![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white) ![PocketBase](https://img.shields.io/badge/pocketbase-%23b8dbe4.svg?style=for-the-badge&logo=Pocketbase&logoColor=black) ![Single Store](https://img.shields.io/badge/Single%20Store-AA00FF?style=for-the-badge&logo=singlestore&logoColor=white) ![Arango DB](https://img.shields.io/badge/ArangoDB-DDE072?style=for-the-badge&logo=arangodb&logoColor=white) ![Realm](https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![MaxCompute](https://img.shields.io/badge/MaxCompute-%23FF6701?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MusicBrainz](https://img.shields.io/badge/Musicbrainz-EB743B?style=for-the-badge&logo=musicbrainz&logoColor=BA478F)
-
-</div>
-
-### ☁️ Cloud, Hosting & Servers
-
-<div align="center">
-
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Scaleway](https://img.shields.io/badge/SCALEWAY-%234f0599.svg?style=for-the-badge&logo=scaleway&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
-
-</div>
-
-### 🤖 AI, Machine Learning & Data Science
-
-<div align="center">
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-</div>
-
-### 🔧 DevOps, Version Control & Testing
-
-<div align="center">
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Forgejo](https://img.shields.io/badge/forgejo-%23FB923C.svg?style=for-the-badge&logo=forgejo&logoColor=white) ![Apache Subversion](https://img.shields.io/badge/subversion-%23809CC9.svg?style=for-the-badge&logo=subversion&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![CloudBees](https://img.shields.io/badge/CloudBees-1997B5&?logo=cloudbees&logoColor=white&style=for-the-badge) ![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white)
-
-</div>
-
-### 🔐 API, Security & Productivity Tools
-
-<div align="center">
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![Swagger](https://img.shields.io/badge/-Swagger-%2385EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Alfred](https://img.shields.io/badge/alfred-%235C1F87.svg?style=for-the-badge&logo=alfred)
-
-</div>
-
-### 🎭 Design & Creative Tools
-
-<div align="center">
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff)
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## 🎯 Focus Areas
-
-<div align="center">
-
-| 🌐 Web Development | 📱 App Development | 🐞 Bug Bounty | 🔐 Security |
-|:---:|:---:|:---:|:---:|
-| Full-stack websites | Mobile apps | Responsible disclosure | Ethical hacking |
-| Modern frameworks | Cross-platform | Real-world websites | Web exploitation |
-| Scaling & performance | Clean UI/UX | Vulnerability research | API security testing |
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="185" src="https://github-readme-stats.shion.dev/api?username=Anamol-yadav7061&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub stats" />
-<img height="185" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Anamol-yadav7061&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Anamol-yadav7061&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-### 📈 Contribution Graph
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anamol-yadav7061&theme=tokyo-night&hide_border=true&area=true&custom_title=Anamol%27s%20Contribution%20Graph" alt="Contribution graph" />
-
-### 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Anamol-yadav7061&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies" />
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## 📫 Let's Connect
-
-<div align="center">
-
-📧 **anamolsir7061@gmail.com**
-
-<br/>
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anamolsir7061@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnamolKumarsir)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anamol_7061)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@anamolkumar-e1k)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnamolkumarXA)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/anamol_706153)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/Devloper7061)
-[![Website](https://img.shields.io/badge/Website-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=black)](https://anamol-yadav7061.github.io/-.com/)
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider" />
-
-## ☕ Support My Work
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=FFDD00&center=true&vCenter=true&width=650&height=40&lines=If+you+like+my+work%2C+buy+me+a+coffee+%E2%98%95;Every+coffee+helps+me+build+more+cool+things+%F0%9F%9A%80;Thank+you+for+your+support+%E2%9D%A4%EF%B8%8F" alt="Support typing" />
-
-<br/><br/>
-
-<a href="https://buymeacoffee.com/anamolsir7061">
-  <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=anamolsir7061&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy Me A Coffee" height="60" />
-</a>
-
-<br/><br/>
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/anamolsir7061)
-
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&repeat=true&width=900&height=50&lines=%E2%9C%A8+Thanks+for+visiting+my+cyber+profile!;%F0%9F%9A%80+Let's+build+something+legendary+together!;%F0%9F%9B%A1%EF%B8%8F+Let's+secure+the+web%2C+one+bug+at+a+time!;%F0%9F%92%BB+Code.+Break.+Secure.+Repeat." alt="Footer typing" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random quote" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:000000,30:020617,60:0a1628,100:00111a&animation=twinkling" width="100%" alt="footer wave" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=35&lines=Thanks+for+visiting+my+profile+%E2%9D%A4%EF%B8%8F;Let's+build+and+secure+something+awesome+together+%F0%9F%9A%80" alt="Footer typing" />
+  <sub>⚡ Designed with 💙 by <b>Anamol Kumar Yadav</b> | Stay Curious. Stay Dangerous (Ethically). ⚡</sub>
 </div>
-
-<!-- ═══════════════ ANIMATED FOOTER ═══════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&animation=twinkling" alt="footer" />
