@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <a href="https://anamol-yadav7061.github.io/-.com/">
+  <a href="https://anamol-yadav7061.github.io/.com/">
     <img src="https://img.shields.io/badge/%F0%9F%8C%90_WEBSITE-LIVE_NOW-00F5FF?style=for-the-badge&labelColor=050014&logo=googlechrome&logoColor=00F5FF" />
   </a>
   <a href="mailto:anamolsir7061@gmail.com">
@@ -125,17 +125,63 @@
 </div>
 
 <div align="center">
-  <a href="https://anamol-yadav7061.github.io/-.com/">
-    <img width="86%" src="https://api.microlink.io/?url=https%3A%2F%2Fanamol-yadav7061.github.io%2F-.com%2F&screenshot=true&meta=false&embed=screenshot.url" />
+  <a href="https://anamol-yadav7061.github.io/.com/">
+    <img width="86%" src="https://api.microlink.io/?url=https%3A%2F%2Fanamol-yadav7061.github.io%2F.com%2F&screenshot=true&meta=false&embed=screenshot.url" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://anamol-yadav7061.github.io/-.com/">
+  <a href="https://anamol-yadav7061.github.io/.com/">
     <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=24&duration=1500&pause=500&color=00F5FF&center=true&vCenter=true&repeat=true&width=600&height=55&lines=%E2%96%B6%E2%96%B6%E2%96%B6+ENTER+MY+WEBSITE+%E2%97%80%E2%97%80%E2%97%80;%F0%9F%94%A5+LIVE+NOW+%7C+CLICK+HERE+%F0%9F%94%A5" />
   </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&duration=2000&pause=600&color=00F5FF&center=true&vCenter=true&repeat=true&width=820&height=60&lines=%F0%9F%8C%90+ALL+MY+WEBSITES+%2F%2F+VERIFIED+LIVE+%F0%9F%8C%90;%F0%9F%94%A5+CHECKED+%E2%80%94+ALL+SYSTEMS+ONLINE+%F0%9F%94%A5" />
+</div>
+
+<div align="center">
+  <a href="https://anamol-yadav7061.github.io/Sentool/"><img src="https://img.shields.io/badge/%F0%9F%9B%A0_SENTOOL-WEB+%26+PWA-38BDF8?style=for-the-badge&labelColor=050014&logo=github&logoColor=38BDF8" /></a>
+  <a href="https://anamol-yadav7061.github.io/.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_ANAMOL.COM-PERSONAL+SITE-00F5FF?style=for-the-badge&labelColor=050014&logo=googlechrome&logoColor=00F5FF" /></a>
+  <a href="https://anamol-yadav7061.github.io/Stambh-classes-website-/"><img src="https://img.shields.io/badge/%F0%9F%93%9A_STAMBH+CLASSES-STUDY+WEBSITE-39FF14?style=for-the-badge&labelColor=050014&logo=googlechrome&logoColor=39FF14" /></a>
+  <a href="https://anamol-yadav7061.github.io/termforge-studio/"><img src="https://img.shields.io/badge/%F0%9F%92%BB_TERMFORGE+STUDIO-TERMINAL+ART-FF00FF?style=for-the-badge&labelColor=050014&logo=googlechrome&logoColor=FF00FF" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://anamol-yadav7061.github.io/Sentool/">
+    <img width="92%" src="https://raw.githubusercontent.com/Anamol-yadav7061/Sentool/main/assets/sentool-banner.svg" alt="SENTOOL Live Website Banner" />
+  </a>
+</div>
+
+<br/>
+
+### 🌐 Live Websites (Verified · GitHub Pages)
+
+| # | Website | Live Link (HTTP 200 ✓) | Source Repository | What it is |
+|---|---|---|---|---|
+| 1 | **SENTOOL** | [anamol-yadav7061.github.io/Sentool](https://anamol-yadav7061.github.io/Sentool/) | [Anamol-yadav7061/Sentool](https://github.com/Anamol-yadav7061/Sentool) | Local-first OSINT, Visual OCR, PCAP & Forensics PWA — installable web app + cross-platform releases |
+| 2 | **ANAMOL .com** | [anamol-yadav7061.github.io/.com](https://anamol-yadav7061.github.io/.com/) | [Anamol-yadav7061/.com](https://github.com/Anamol-yadav7061/.com) | Personal cyber portfolio / first website |
+| 3 | **Stambh Classes Website** | [anamol-yadav7061.github.io/Stambh-classes-website-](https://anamol-yadav7061.github.io/Stambh-classes-website-/) | [Anamol-yadav7061/Stambh-classes-website-](https://github.com/Anamol-yadav7061/Stambh-classes-website-) | Coaching / study website |
+| 4 | **TermForge Studio** | [anamol-yadav7061.github.io/termforge-studio](https://anamol-yadav7061.github.io/termforge-studio/) | [Anamol-yadav7061/termforge-studio](https://github.com/Anamol-yadav7061/termforge-studio) | Bilingual EN/HI terminal & ASCII art studio with 18 themes and exports |
+
+### 💻 Web Apps & Website Projects (Source / Run Locally)
+
+| Project | Repository | Notes |
+|---|---|---|
+| **Anamol Hacker Portfolio** | [anamol-hacker-portfolio](https://github.com/Anamol-yadav7061/anamol-hacker-portfolio) | Cinematic React + GSAP developer / ethical hacker portfolio (Vite source) |
+| **Readme Studio** | [readme-studio](https://github.com/Anamol-yadav7061/readme-studio) | Browser-based GitHub Profile README builder |
+| **DevKit** | [devkit](https://github.com/Anamol-yadav7061/devkit) | Private all-in-one browser developer toolbox (JSON, Base64, URL, UUID, password) |
+| **Stambh Classes App** | [Stambh-classes-app](https://github.com/Anamol-yadav7061/Stambh-classes-app) | Coaching Android/Firebase app (Pages preview currently offline — source available) |
+
+<div align="center">
+  <img src="https://img.shields.io/badge/%E2%9C%85+ALL+LIVE+LINKS-VERIFIED+HTTP+200-39FF14?style=for-the-badge&labelColor=050014" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%A5+COMPLETE+WEBSITE+DIRECTORY-4+LIVE+%2B+4+APPS-00F5FF?style=for-the-badge&labelColor=050014" />
 </div>
 
 <div align="center">
